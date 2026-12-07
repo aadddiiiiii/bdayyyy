@@ -110,15 +110,6 @@ footer{color:var(--muted);font-size:.9rem;text-align:center}
     </ul>
   </section>
 
-  <section aria-labelledby="st">
-    <h2 id="st">Share the love</h2>
-    <div class="share">
-      <button id="copy" type="button">Copy link</button>
-      <button id="again" class="ghost" type="button">More confetti</button>
-    </div>
-    <p class="toast" id="toast" role="status"></p>
-  </section>
-
   <footer>Happy Birthday, Shifu. Have the best day ever.</footer>
 </main>
 
@@ -148,15 +139,6 @@ footer{color:var(--muted);font-size:.9rem;text-align:center}
   }
   function party(){var w=innerWidth;burst(90,w*.25,innerHeight*.55);burst(90,w*.75,innerHeight*.55);setTimeout(function(){burst(80,w*.5,innerHeight*.4)},250)}
   setTimeout(party,500);
-  document.getElementById('again').addEventListener('click',party);
-
-  var toast=document.getElementById('toast');
-  document.getElementById('copy').addEventListener('click',function(){
-    var u=location.href.split('#')[0];
-    function ok(){toast.textContent='Link copied. Send it to anyone.'}
-    function fail(){toast.textContent='Copy this link from the address bar to share it.'}
-    try{navigator.clipboard.writeText(u).then(ok,fail)}catch(e){fail()}
-  });
 })();
 </script>
 
